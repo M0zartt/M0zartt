@@ -3,21 +3,34 @@ M0zartt
 </p>
 
 <p align="center">
-  <img src="assets/banner.jpg" width="300">
+  <img src="assets/blackhole.jpg" width="500">
 </p>
----
 
 ### About Me
+---
+<div align="center">
+    <pre>
+  Interested in understanding systems from inside out.
 
-- Cybersecurity student.
-- Interested in Linux internals and low-level programming.
-- Studying malware research and reverse engineering.
-- Exploring C, ASM-X64, python and operating systems.
+  Areas of interest:
 
-### Technologies & Tools
+- Malware analysis / Binary exploitation
+- Network and computer architecture
+- Red Team / Blue Team
+- C, ASM-X64, python and Linux 🐧
+    </pre>
+    </div>
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+## Statistics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M0zartt&theme=github_dark" width="95%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M0zart&theme=github_dark" width="47%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=M0zart&theme=github_dark" width="47%" />
+</p>
+
+---
