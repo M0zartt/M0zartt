@@ -4,7 +4,7 @@
 
 
 <p align="center">
-<samp>Low-Level Development • Cybersecurity</samp>
+<samp>$ Low-Level Development • Cybersecurity</samp>
 </p>
 
 ---
